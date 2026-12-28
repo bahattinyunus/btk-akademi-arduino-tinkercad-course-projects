@@ -2,6 +2,9 @@
 
 # Arduino BTK Course Repository
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ![License](https://img.shields.io/github/license/bahattinyunuscetin/arduino_btk_course?style=for-the-badge&color=blue)
 ![Issues](https://img.shields.io/github/issues/bahattinyunuscetin/arduino_btk_course?style=for-the-badge&color=orange)
 ![Pull Requests](https://img.shields.io/github/issues-pr/bahattinyunuscetin/arduino_btk_course?style=for-the-badge&color=green)
